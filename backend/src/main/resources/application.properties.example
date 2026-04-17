@@ -13,3 +13,7 @@ spring.jpa.show-sql=true
 # Redis Connection Settings
 spring.data.redis.host=localhost
 spring.data.redis.port=6379
+
+# Document Persistence Settings
+# How often (ms) the scheduler flushes Redis docs to PostgreSQL (default: 5 minutes)
+coweave.persistence.flush-interval-ms=300000
